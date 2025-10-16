@@ -1,5 +1,7 @@
 package main.java.Assignment1;
 
+package main.java.Assignment1;
+
 public class MySelf {
     public static void main(String[] args) {
         //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
